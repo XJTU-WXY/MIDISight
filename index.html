@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIDI Sight</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="widget" class="glass" data-tauri-drag-region>
+      <div class="toolbar">
+        <button id="btn-close" class="icon-btn" title="Close">✕</button>
+        <button id="btn-settings" class="icon-btn" title="Settings">⚙</button>
+      </div>
+
+      <div id="staff-container"></div>
+      <div id="chord-name">—</div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

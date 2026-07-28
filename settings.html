@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings</title>
+    <link rel="stylesheet" href="/src/settings.css" />
+  </head>
+  <body>
+    <div class="panel">
+
+      <label class="field">
+        <span class="field-label">MIDI Input Device</span>
+        <div class="row">
+          <select id="midi-device"></select>
+          <button id="refresh-btn" class="refresh-btn" title="Refresh device list">⟳</button>
+        </div>
+        <span id="midi-empty-hint" class="hint" hidden
+          >No MIDI device detected. Please connect a device and click the refresh button.</span
+        >
+      </label>
+
+      <label class="field">
+        <span class="field-label">Staff Key Signature</span>
+        <select id="key-signature"></select>
+      </label>
+
+      <label class="field">
+        <span class="field-label">Opacity</span>
+        <div class="row">
+          <input id="opacity" type="range" min="0.1" max="1" step="0.01" />
+          <span id="opacity-value" class="opacity-value">55%</span>
+        </div>
+      </label>
+
+      <div class="section-divider">Chord Display</div>
+
+      <label class="field checkbox-field">
+        <input id="chord-visible" type="checkbox" />
+        <span>Show Chord Names</span>
+      </label>
+
+      <label class="field">
+        <span class="field-label">Font</span>
+        <select id="chord-font"></select>
+      </label>
+
+      <label class="field">
+        <span class="field-label">Font Size</span>
+        <div class="row">
+          <input id="chord-size" type="range" min="10" max="40" step="1" />
+          <span id="chord-size-value" class="opacity-value">22px</span>
+        </div>
+      </label>
+
+      <label class="field">
+        <span class="field-label">Color</span>
+        <div class="row">
+          <input id="chord-color" type="color" />
+        </div>
+      </label>
+    </div>
+
+    <script type="module" src="/src/settings.ts"></script>
+  </body>
+</html>
